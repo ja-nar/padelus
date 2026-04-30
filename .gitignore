@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Output
+output_videos/
+run_artifacts/
+
+# macOS
+.DS_Store
